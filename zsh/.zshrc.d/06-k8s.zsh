@@ -2,6 +2,8 @@
 # -------------------------------------------------------------
 # Kubernetes (kubectl) aliases and functions.
 
+export KUBECONFIG=~/.kube/foro-prod
+
 # Opening a bash shell in a pod
 kshell() {
     if [ -z "$1" ]; then
