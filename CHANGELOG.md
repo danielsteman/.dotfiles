@@ -1,3 +1,13 @@
+## [1.12.3](https://github.com/danielsteman/.dotfiles/compare/v1.12.2...v1.12.3) (2026-12-11)
+
+### 🐛 Bug Fixes
+
+* **nvim:** bump lazy-lock so telescope works with treesitter main ([a08e5e4](https://github.com/danielsteman/.dotfiles/commit/a08e5e401f50a440440a8fa60e892b3936399159))
+
+### 🔧 Chore
+
+* update ([fda1943](https://github.com/danielsteman/.dotfiles/commit/fda1943f490938c3892224bfdaf4694cb21ddf0f))
+
 ## [1.12.2](https://github.com/danielsteman/.dotfiles/compare/v1.12.1...v1.12.2) (2026-11-09)
 
 ### 🐛 Bug Fixes
