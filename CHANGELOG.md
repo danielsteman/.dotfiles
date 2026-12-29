@@ -1,3 +1,9 @@
+## [1.12.4](https://github.com/danielsteman/.dotfiles/compare/v1.12.3...v1.12.4) (2026-12-29)
+
+### 🐛 Bug Fixes
+
+* **zsh:** TLS trust for Omnigent runners and Nix Claude Code ([8a26be9](https://github.com/danielsteman/.dotfiles/commit/8a26be9da5805d6a5967c4aef2f1189ed2617ca4))
+
 ## [1.12.3](https://github.com/danielsteman/.dotfiles/compare/v1.12.2...v1.12.3) (2026-12-11)
 
 ### 🐛 Bug Fixes
