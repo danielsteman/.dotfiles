@@ -89,3 +89,6 @@ yolo() {
   fi
 }
 yolo2() { CLAUDE_CONFIG_DIR=$HOME/.claude-second yolo "$@" }
+
+# Omnigent
+alias plan='omnigent run ~/agents/planner.yaml'

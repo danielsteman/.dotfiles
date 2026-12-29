@@ -24,3 +24,8 @@ export PATH="/Users/danielsteman/.codeium/windsurf/bin:$PATH"
 export SOPS_AGE_KEY_FILE=~/.config/sops/age/keys.txt
 
 export AWS_PROFILE=AdministratorAccess-348513603635
+
+# Nix Claude Code + Omnigent runners: host allowlist forwards NODE_EXTRA_CA_CERTS, not NIX_SSL_CERT_FILE.
+if [ -n "${NIX_SSL_CERT_FILE:-}" ] && [ -z "${NODE_EXTRA_CA_CERTS:-}" ]; then
+  export NODE_EXTRA_CA_CERTS="$NIX_SSL_CERT_FILE"
+fi
